@@ -1,0 +1,84 @@
+.summary-page {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 32px 24px;
+}
+.summary-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 24px;
+}
+.summary-top h2 { font-size: 22px; font-weight: 700; }
+
+.stat-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+  gap: 12px;
+  margin-bottom: 24px;
+}
+.stat-card {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.stat-label {
+  font-size: 12px;
+  color: var(--text-muted);
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.4px;
+}
+.stat-value {
+  font-size: 24px;
+  font-weight: 700;
+  color: var(--text);
+  font-variant-numeric: tabular-nums;
+}
+.stat-value.completed { color: var(--success); }
+.stat-value.inprogress { color: var(--primary-light); }
+.stat-value.pending { color: var(--warning); }
+
+.summary-body {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+@media (max-width: 700px) { .summary-body { grid-template-columns: 1fr; } }
+
+.summary-section h3 {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.4px;
+  margin-bottom: 4px;
+}
+
+.no-data { color: var(--text-dim); font-size: 13px; margin-top: 12px; }
+
+.worked-list { display: flex; flex-direction: column; gap: 10px; margin-top: 14px; }
+.worked-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 12px;
+  background: var(--bg-hover);
+  border-radius: var(--radius-sm);
+  gap: 12px;
+}
+.worked-info { display: flex; align-items: center; gap: 8px; overflow: hidden; }
+.worked-title { font-size: 13px; font-weight: 500; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.worked-time { font-size: 13px; font-weight: 600; color: var(--primary-light); white-space: nowrap; font-variant-numeric: tabular-nums; }
+
+.chart-tooltip {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding: 8px 12px;
+  font-size: 13px;
+}
+.tooltip-label { color: var(--text-muted); margin-bottom: 2px; }
+.tooltip-val { font-weight: 600; color: var(--primary-light); }
+
+.center-loader { display: flex; justify-content: center; padding: 60px; }
